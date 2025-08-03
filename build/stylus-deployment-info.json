@@ -1,0 +1,13 @@
+{
+  "network": "arbitrum-sepolia",
+  "deployer_address": "0x5Cad5EED16f741d60C6Cef1b5Fe87d666D6C5e3e",
+  "cache_manager_address": "",
+  "token0_address": "0xbb787f0f83180a070a42109b132f3ef68ee0a09f",
+  "token0_tx": "0xd3cd669633da80ebfae48b4455a8f447d8857131e351bc47772df4f485e395c8",
+  "token1_address": "0xfdd3b8d18dda4f2648c5815ad50415ecb8e3781e",
+  "token1_tx": "0x25332930f06b37a6b2796e8b6514e1c858e4faaa0e047d7e2ee2e4339131238e",
+  "uniswap_address": "0x2e9cebf54b2c909596d8e49b4537e63befa9ae81",
+  "uniswap_tx": "0xb3120e65478c3cb12ed041858d6c1ac24f0b88aa001391b983d9bf25caafe62a",
+  "rpc_url": "https://sepolia-rollup.arbitrum.io/rpc",
+  "deployment_time": "2025-08-03T08:54:43Z"
+}
